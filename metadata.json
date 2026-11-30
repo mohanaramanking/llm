@@ -1,0 +1,6 @@
+{
+  "name": "OpenWeights — LLM Download Directory",
+  "description": "Browse verified open-weight large language models, compare quantization sizes and VRAM requirements, and get direct Hugging Face download links and CLI commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
